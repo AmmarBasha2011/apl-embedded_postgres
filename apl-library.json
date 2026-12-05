@@ -1,0 +1,20 @@
+{
+  "name": "embedded_postgres",
+  "package": "embedded-postgres",
+  "version": "1.0.0",
+  "title": "مكتبة embedded_postgres — مكتبة embedded_postgres للغة APL للغة APL",
+  "description": "مكتبة embedded_postgres للغة APL. كلمات عربية للغة APL تلف حزمة embedded_postgres.",
+  "entry": "embedded_postgres_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "embedded-postgres"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "embedded_postgres"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-embedded_postgres"
+}
