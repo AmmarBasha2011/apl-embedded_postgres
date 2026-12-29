@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة embedded_postgres للغة APL
 
 مكتبة embedded_postgres للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `embedded_postgres`.
